@@ -1,4 +1,4 @@
-# 60 Days WordPress + PHP + n8n Challenge
+# 60 Days WordPress + PHP + n8n Course
 
 ## Day 1
 
